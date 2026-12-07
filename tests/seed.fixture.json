@@ -1,0 +1,38 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Hannah HR",
+      "email": "hr@co.com",
+      "password": "hr123",
+      "role": "hr",
+      "managerId": null
+    },
+    {
+      "id": 2,
+      "name": "Mark Manager",
+      "email": "manager@co.com",
+      "password": "mgr123",
+      "role": "manager",
+      "managerId": null
+    },
+    {
+      "id": 3,
+      "name": "Eve Employee",
+      "email": "eve@co.com",
+      "password": "emp123",
+      "role": "employee",
+      "managerId": 2
+    },
+    {
+      "id": 4,
+      "name": "Sam Employee",
+      "email": "sam@co.com",
+      "password": "emp123",
+      "role": "employee",
+      "managerId": 2
+    }
+  ],
+  "attendance": [],
+  "leave": []
+}
